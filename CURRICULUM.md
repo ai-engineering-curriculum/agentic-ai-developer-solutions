@@ -13,6 +13,7 @@ status, see [`SOLUTIONS_INDEX.md`](./SOLUTIONS_INDEX.md).
 | mod-104 | Retrieval Basics (Embeddings & Simple RAG) | [`modules/mod-104-retrieval-basics`](./modules/mod-104-retrieval-basics) |
 | mod-105 | Your First Agent: The Reason-Act Loop | [`modules/mod-105-first-agent`](./modules/mod-105-first-agent) |
 | mod-106 | LLM App Deployment | [`modules/mod-106-llm-app-deployment`](./modules/mod-106-llm-app-deployment) |
+| mod-109 | Minimal Eval and Regression Checks | [`modules/mod-109-minimal-eval-and-regression-checks`](./modules/mod-109-minimal-eval-and-regression-checks) |
 
 ## Projects
 
